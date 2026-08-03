@@ -1,0 +1,1899 @@
+/* =====================================
+   GOOGLE FONT
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* =====================================
+   RESET
+===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#020617;
+
+    overflow-x:hidden;
+
+    overflow-y:auto;
+
+    color:#fff;
+
+}
+
+/* =====================================
+   COMMON
+===================================== */
+
+.hidden{
+    display:none !important;
+}
+
+button{
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+/* =====================================
+   SCENE 1
+===================================== */
+
+#loading-screen{
+
+    position:fixed;
+
+    inset:0;
+
+    width:100%;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    background:
+    radial-gradient(circle at top,#16213e,#09111f,#000);
+
+    z-index:99999;
+
+}
+
+/* =====================
+      STARS
+===================== */
+
+#stars{
+
+    position:absolute;
+
+    inset:0;
+
+}
+
+.star{
+
+    position:absolute;
+
+    width:3px;
+
+    height:3px;
+
+    border-radius:50%;
+
+    background:white;
+
+    animation:twinkle 2.5s infinite ease-in-out;
+
+}
+
+@keyframes twinkle{
+
+    0%,100%{
+
+        opacity:.2;
+        transform:scale(.5);
+
+    }
+
+    50%{
+
+        opacity:1;
+        transform:scale(1.8);
+
+    }
+
+}
+
+/* =====================
+      CENTER
+===================== */
+
+.loading-content{
+
+    width:min(90%,520px);
+
+    text-align:center;
+
+    position:relative;
+
+    z-index:5;
+
+}
+
+/* =====================
+      GIFT
+===================== */
+
+.gift{
+
+    font-size:clamp(80px,10vw,130px);
+
+    animation:giftFloat 3s infinite ease-in-out;
+
+    filter:drop-shadow(0 0 25px gold);
+
+}
+
+@keyframes giftFloat{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-18px);
+
+    }
+
+}
+
+/* =====================
+      TITLE
+===================== */
+
+.loading-content h1{
+
+    margin-top:25px;
+
+    font-size:clamp(2rem,5vw,3.4rem);
+
+    font-weight:700;
+
+    line-height:1.2;
+
+}
+
+.loading-content p{
+
+    margin-top:15px;
+
+    color:#d6d6d6;
+
+    font-size:clamp(1rem,2vw,1.2rem);
+
+    line-height:1.8;
+
+}
+
+/* =====================
+    LOADING BAR
+===================== */
+
+.loading-bar{
+
+    width:100%;
+
+    height:14px;
+
+    margin:35px auto 20px;
+
+    background:#1f2937;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+}
+
+.loading-progress{
+
+    width:0%;
+
+    height:100%;
+
+    border-radius:50px;
+
+    background:
+
+    linear-gradient(
+        90deg,
+        #FFD700,
+        #FF7B00,
+        #FF2D55
+    );
+
+}
+
+/* =====================
+      PERCENT
+===================== */
+
+#loading-percent{
+
+    font-size:clamp(1.6rem,3vw,2.2rem);
+
+    color:#FFD700;
+
+    font-weight:700;
+
+}
+
+/* =====================
+      RESPONSIVE
+===================== */
+
+@media(max-width:768px){
+
+.loading-content{
+
+width:92%;
+
+}
+
+.loading-bar{
+
+height:12px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.loading-content{
+
+width:94%;
+
+}
+
+.loading-bar{
+
+height:10px;
+
+margin:28px auto 18px;
+
+}
+
+.loading-content h1{
+
+font-size:2rem;
+
+}
+
+.loading-content p{
+
+font-size:1rem;
+
+}
+
+.gift{
+
+font-size:85px;
+
+}
+
+}
+
+/* =====================================
+   SCENE 2 - MAGICAL DOOR
+===================================== */
+
+#scene2{
+
+    position:fixed;
+    inset:0;
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+    overflow-y:auto;
+    overflow-x:hidden;
+
+    background:
+    radial-gradient(circle at top,#132238,#07111f,#000);
+
+    z-index:1000;
+
+}
+
+/* =====================
+      STARS
+===================== */
+
+#scene2-stars{
+
+    position:absolute;
+    inset:0;
+    overflow:hidden;
+
+}
+
+.star2{
+
+    position:absolute;
+
+    width:3px;
+    height:3px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    animation:twinkle 3s infinite ease-in-out;
+
+}
+
+/* =====================
+        MOON
+===================== */
+
+.moon{
+
+    position:absolute;
+
+    top:6%;
+    right:6%;
+
+    width:clamp(70px,10vw,140px);
+
+    aspect-ratio:1;
+
+    border-radius:50%;
+
+    background:#FFF9D9;
+
+    box-shadow:
+    0 0 20px #fff,
+    0 0 50px #FFE082,
+    0 0 120px rgba(255,223,90,.7);
+
+}
+
+/* =====================
+      LIGHT
+===================== */
+
+.light-rays{
+
+    position:absolute;
+
+    inset:0;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    background:
+
+    radial-gradient(circle,
+    rgba(255,255,220,.9) 0%,
+    rgba(255,220,100,.45) 25%,
+    transparent 70%);
+
+    transition:1.5s;
+
+}
+
+.lightOn{
+
+    opacity:1;
+
+}
+
+/* =====================
+      CONTENT
+===================== */
+
+.scene-content{
+
+    width:min(92%,750px);
+
+    text-align:center;
+
+    margin-top:40px;
+
+    position:relative;
+
+    z-index:50;
+
+}
+
+/* =====================
+      TITLE
+===================== */
+
+#typingText{
+
+    font-size:clamp(2rem,6vw,4.3rem);
+
+    line-height:1.2;
+
+    color:#fff;
+
+    text-shadow:0 0 25px gold;
+
+    min-height:90px;
+
+}
+
+/* =====================
+      PARAGRAPH
+===================== */
+
+.scene-content p{
+
+    margin:20px auto 35px;
+
+    max-width:600px;
+
+    color:#ddd;
+
+    line-height:1.8;
+
+    font-size:clamp(1rem,2vw,1.2rem);
+
+}
+
+/* =====================
+      DOOR
+===================== */
+
+.door-wrapper{
+
+    position:relative;
+
+    perspective:1200px;
+
+    z-index:20;
+
+}
+
+.door-glow{
+
+    position:absolute;
+
+    inset:-30px;
+
+    border-radius:20px;
+
+    background:rgba(255,215,0,.18);
+
+    filter:blur(45px);
+
+    animation:doorGlow 3s infinite;
+
+}
+
+@keyframes doorGlow{
+
+    0%,100%{
+
+        transform:scale(1);
+
+        opacity:.5;
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+        opacity:1;
+
+    }
+
+}
+
+.door{
+
+    position:relative;
+
+    width:clamp(170px,22vw,240px);
+
+    height:clamp(270px,38vw,360px);
+
+    background:
+
+    linear-gradient(
+        to bottom,
+        #9b6734,
+        #603813
+    );
+
+    border:6px solid #d4af37;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transform-origin:left center;
+
+    transition:1s;
+
+    animation:doorFloat 4s infinite ease-in-out;
+
+    box-shadow:0 0 30px rgba(255,215,0,.4);
+
+}
+
+@keyframes doorFloat{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+}
+
+.door:hover{
+
+    transform:scale(1.04);
+
+}
+
+.openDoor{
+
+    transform:perspective(1200px) rotateY(-115deg);
+
+}
+
+/* =====================
+    DOOR FRAME
+===================== */
+
+.door-frame{
+
+    position:absolute;
+
+    inset:18px;
+
+    border:3px solid rgba(255,255,255,.18);
+
+}
+
+/* =====================
+       KNOB
+===================== */
+
+.door-knob{
+
+    position:absolute;
+
+    width:16px;
+    height:16px;
+
+    border-radius:50%;
+
+    background:#FFD700;
+
+    right:18px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    box-shadow:0 0 12px gold;
+
+}
+
+/* =====================
+      BUTTON
+===================== */
+
+#doorBtn{
+
+    padding:16px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:clamp(1rem,2vw,1.2rem);
+
+    font-weight:700;
+
+    background:
+
+    linear-gradient(
+        45deg,
+        #FFD700,
+        #ff9800
+    );
+
+    color:#111;
+
+    transition:.3s;
+
+    box-shadow:0 10px 25px rgba(255,215,0,.3);
+
+}
+
+#doorBtn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 35px rgba(255,215,0,.5);
+
+}
+
+/* =====================
+      TABLET
+===================== */
+
+@media(max-width:768px){
+
+.moon{
+
+width:85px;
+
+right:20px;
+
+top:20px;
+
+}
+
+.door{
+
+width:170px;
+
+height:270px;
+
+}
+
+.scene-content{
+
+padding:0 20px;
+
+}
+
+}
+
+/* =====================
+     SMALL MOBILE
+===================== */
+
+@media(max-width:480px){
+
+#typingText{
+
+font-size:1.9rem;
+
+min-height:70px;
+
+}
+
+.scene-content p{
+
+font-size:.95rem;
+
+}
+
+.door{
+
+width:150px;
+
+height:240px;
+
+}
+
+#doorBtn{
+
+width:220px;
+
+padding:15px;
+
+}
+
+}
+
+/* ==========================================
+   SCENE 3 - LUXURY GIFT
+========================================== */
+
+#scene3{
+
+    position:fixed;
+    inset:0;
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+    overflow-y:auto;
+    overflow-x:hidden;
+
+    background:
+    radial-gradient(circle at center,#2b0d4d,#130420,#000);
+
+    z-index:2000;
+
+}
+
+.hidden{
+    display:none;
+}
+
+/* ======================
+      GLOW
+====================== */
+
+.gift-glow{
+
+    position:absolute;
+
+    width:380px;
+    height:380px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(circle,
+    rgba(255,215,0,.45),
+    transparent 70%);
+
+    filter:blur(70px);
+
+    animation:glowPulse 3s infinite;
+
+    pointer-events:none;
+
+}
+
+@keyframes glowPulse{
+
+0%,100%{
+
+transform:scale(1);
+
+opacity:.6;
+
+}
+
+50%{
+
+transform:scale(1.15);
+
+opacity:1;
+
+}
+
+}
+
+/* ======================
+      GIFT
+====================== */
+
+.gift-box{
+
+    position:relative;
+
+    width:190px;
+    height:190px;
+
+    cursor:pointer;
+
+    animation:giftDrop 1.5s ease forwards;
+
+    z-index:20;
+
+}
+
+@keyframes giftDrop{
+
+0%{
+
+transform:translateY(-500px);
+
+}
+
+70%{
+
+transform:translateY(40px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* BOX */
+
+.box{
+
+position:absolute;
+
+bottom:0;
+
+width:190px;
+height:135px;
+
+background:#ff3d6e;
+
+border-radius:10px;
+
+box-shadow:
+
+0 15px 35px rgba(0,0,0,.4);
+
+}
+
+/* LID */
+
+.lid{
+
+position:absolute;
+
+top:12px;
+left:-8px;
+
+width:206px;
+height:42px;
+
+background:#ff6c90;
+
+border-radius:10px;
+
+transition:1s;
+
+transform-origin:left;
+
+}
+
+/* RIBBONS */
+
+.ribbon-v{
+
+position:absolute;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:18px;
+height:190px;
+
+background:#FFD700;
+
+}
+
+.ribbon-h{
+
+position:absolute;
+
+top:60px;
+
+width:190px;
+height:18px;
+
+background:#FFD700;
+
+}
+
+/* OPEN */
+
+.openGift .lid{
+
+transform:
+
+rotate(-35deg)
+
+translateY(-70px);
+
+}
+
+/* ======================
+      MESSAGE
+====================== */
+
+.birthday-message{
+
+margin-top:70px;
+
+text-align:center;
+
+padding:20px;
+
+opacity:0;
+
+transform:translateY(40px);
+
+transition:1.2s;
+
+max-width:700px;
+
+}
+
+.showMessage{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+.birthday-message h1{
+
+font-size:
+
+clamp(2.5rem,6vw,5rem);
+
+color:white;
+
+text-shadow:
+
+0 0 20px gold,
+
+0 0 40px gold;
+
+}
+
+.birthday-message h2{
+
+margin-top:20px;
+
+font-size:
+
+clamp(1.5rem,3vw,2.5rem);
+
+color:#FFD700;
+
+}
+
+.birthday-message p{
+
+margin-top:20px;
+
+font-size:
+
+clamp(1rem,2vw,1.2rem);
+
+line-height:1.8;
+
+color:#eee;
+
+}
+
+/* ======================
+      SPARKLES
+====================== */
+
+.sparkle{
+
+position:absolute;
+
+width:8px;
+height:8px;
+
+background:gold;
+
+border-radius:50%;
+
+animation:sparkle 2s infinite;
+
+}
+
+@keyframes sparkle{
+
+0%,100%{
+
+opacity:.2;
+
+transform:scale(.5);
+
+}
+
+50%{
+
+opacity:1;
+
+transform:scale(1.8);
+
+}
+
+}
+
+/* ======================
+      MOBILE
+====================== */
+
+@media(max-width:768px){
+
+.gift-box{
+
+width:150px;
+height:150px;
+
+}
+
+.box{
+
+width:150px;
+height:110px;
+
+}
+
+.lid{
+
+width:166px;
+
+}
+
+.ribbon-h{
+
+width:150px;
+
+}
+
+.ribbon-v{
+
+height:150px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.birthday-message{
+
+width:90%;
+
+}
+
+.birthday-message h1{
+
+font-size:2.2rem;
+
+}
+
+.birthday-message h2{
+
+font-size:1.5rem;
+
+}
+
+}
+
+
+
+/* ===========================================
+   SCENE 4
+=========================================== */
+
+#scene4{
+
+position:fixed;
+
+inset:0;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+background:
+
+linear-gradient(180deg,#1b1035,#090512,#000);
+
+overflow:hidden;
+
+z-index:3000;
+
+}
+
+.letter-bg{
+
+position:absolute;
+
+inset:0;
+
+background:
+
+radial-gradient(circle,
+
+rgba(255,215,0,.15),
+
+transparent 70%);
+
+filter:blur(60px);
+
+}
+
+/* Envelope */
+
+.envelope{
+
+position:relative;
+
+width:220px;
+
+height:150px;
+
+cursor:pointer;
+
+animation:floatEnvelope 3s infinite;
+
+z-index:10;
+
+}
+
+@keyframes floatEnvelope{
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+}
+
+.envelope-body{
+
+position:absolute;
+
+bottom:0;
+
+width:220px;
+
+height:120px;
+
+background:#d7b46a;
+
+border-radius:8px;
+
+}
+
+.envelope-top{
+
+position:absolute;
+
+width:220px;
+
+height:80px;
+
+background:#e6c985;
+
+clip-path:polygon(0 0,100% 0,50% 100%);
+
+transition:1s;
+
+transform-origin:top;
+
+}
+
+.heart-seal{
+
+position:absolute;
+
+left:50%;
+
+top:55%;
+
+transform:translate(-50%,-50%);
+
+font-size:35px;
+
+}
+
+/* Open */
+
+.openEnvelope .envelope-top{
+
+transform:rotateX(180deg);
+
+}
+
+/* Letter */
+
+.letter{
+
+margin-top:40px;
+
+background:#fffdf4;
+
+color:#222;
+
+padding:40px;
+
+border-radius:15px;
+
+width:min(90%,750px);
+
+max-height:70vh;
+
+overflow:auto;
+
+opacity:0;
+
+transform:translateY(60px);
+
+transition:1.2s;
+
+box-shadow:0 30px 80px rgba(0,0,0,.45);
+
+}
+
+.showLetter{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+.letter h1{
+
+text-align:center;
+
+margin-bottom:30px;
+
+color:#8B0000;
+
+}
+
+.letter-content p{
+
+margin-bottom:20px;
+
+line-height:2;
+
+font-size:18px;
+
+}
+
+.letter h2{
+
+margin-top:40px;
+
+text-align:right;
+
+color:#444;
+
+}
+
+@media(max-width:768px){
+
+.letter{
+
+padding:25px;
+
+}
+
+.letter-content p{
+
+font-size:16px;
+
+}
+
+}
+/* ===========================
+   SCENE 5
+=========================== */
+
+#scene5{
+
+position:fixed;
+inset:0;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+background:linear-gradient(135deg,#0f172a,#020617,#000);
+
+overflow-y:auto;
+overflow-x:hidden;
+
+padding:40px 0;
+
+}
+
+.gallery-bg{
+
+position:absolute;
+width:900px;
+height:900px;
+
+background:radial-gradient(circle,gold,transparent);
+
+opacity:.08;
+
+filter:blur(100px);
+
+}
+
+.gallery-title{
+
+color:white;
+
+font-size:clamp(2rem,5vw,4rem);
+
+text-shadow:0 0 20px gold;
+
+margin-bottom:15px;
+
+z-index:2;
+
+}
+
+.gallery-subtitle{
+
+color:#ddd;
+
+margin-bottom:45px;
+
+z-index:2;
+
+}
+
+.gallery{
+
+display:grid;
+
+grid-template-columns:repeat(3,220px);
+
+gap:25px;
+
+z-index:2;
+
+}
+
+.photo{
+
+width:220px;
+
+height:250px;
+
+border-radius:18px;
+
+overflow:hidden;
+
+background:white;
+
+box-shadow:0 15px 35px rgba(0,0,0,.4);
+
+transition:.4s;
+
+animation:floatCard 5s infinite ease-in-out;
+
+}
+
+.photo img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+}
+
+.photo:hover{
+
+transform:scale(1.08) rotate(3deg);
+
+}
+
+.card2{
+
+animation-delay:.5s;
+
+}
+
+.card3{
+
+animation-delay:1s;
+
+}
+
+.card4{
+
+animation-delay:1.5s;
+
+}
+
+.card5{
+
+animation-delay:2s;
+
+}
+
+.card6{
+
+animation-delay:2.5s;
+
+}
+
+@keyframes floatCard{
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+}
+
+#galleryNext{
+
+margin-top:50px;
+
+padding:15px 40px;
+
+border:none;
+
+border-radius:40px;
+
+font-size:18px;
+
+font-weight:bold;
+
+background:gold;
+
+cursor:pointer;
+
+transition:.4s;
+
+z-index:2;
+
+}
+
+#galleryNext:hover{
+
+transform:scale(1.08);
+
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.gallery{
+
+grid-template-columns:repeat(2,180px);
+
+}
+
+.photo{
+
+width:180px;
+
+height:210px;
+
+}
+
+}
+
+@media(max-width:550px){
+
+.gallery{
+
+grid-template-columns:1fr;
+
+}
+
+.photo{
+
+width:240px;
+
+height:270px;
+
+}
+
+}
+
+/* ===========================
+   SCENE 6
+=========================== */
+
+#scene6{
+
+position:fixed;
+inset:0;
+
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+
+background:radial-gradient(circle,#1a0033,#05010f,#000);
+
+overflow-y:auto;
+overflow-x:hidden;
+
+z-index:6000;
+
+padding:20px 0;
+
+}
+
+.cake-title{
+
+font-size:clamp(2.5rem,6vw,4.5rem);
+
+color:white;
+
+text-shadow:0 0 25px gold;
+
+}
+
+.cake-subtitle{
+
+color:#ddd;
+
+margin:20px;
+
+}
+
+.cake{
+
+margin-top:40px;
+
+position:relative;
+
+cursor:pointer;
+
+animation:floatCake 3s infinite ease-in-out;
+
+}
+
+@keyframes floatCake{
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+}
+
+.cake-bottom{
+
+width:240px;
+height:80px;
+
+background:#ff7aa2;
+
+border-radius:20px;
+
+}
+
+.cake-middle{
+
+width:200px;
+height:70px;
+
+background:#ffb3c6;
+
+margin:auto;
+
+border-radius:20px;
+
+}
+
+.cake-top{
+
+width:160px;
+height:60px;
+
+background:#ffe4ec;
+
+margin:auto;
+
+border-radius:20px;
+
+}
+
+.candles{
+
+display:flex;
+
+justify-content:center;
+
+gap:25px;
+
+margin-bottom:-5px;
+
+}
+
+.candle{
+
+width:12px;
+
+height:45px;
+
+background:white;
+
+position:relative;
+
+border-radius:4px;
+
+}
+
+.candle::after{
+
+content:"";
+
+position:absolute;
+
+top:-14px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:10px;
+
+height:15px;
+
+background:gold;
+
+border-radius:50%;
+
+box-shadow:0 0 20px orange;
+
+animation:flicker .25s infinite alternate;
+
+}
+
+@keyframes flicker{
+
+from{
+
+transform:translateX(-50%) scale(1);
+
+}
+
+to{
+
+transform:translateX(-50%) scale(.8);
+
+}
+
+}
+
+/* Balloons */
+
+.balloon{
+
+position:absolute;
+
+bottom:-150px;
+
+width:55px;
+
+height:75px;
+
+border-radius:50%;
+
+animation:rise 12s linear infinite;
+
+}
+
+.red{left:10%;background:#ff4d6d;}
+.blue{left:25%;background:#4dabff;}
+.green{left:40%;background:#00c853;}
+.yellow{left:65%;background:#ffd43b;}
+.pink{left:85%;background:#ff99cc;}
+
+@keyframes rise{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+100%{
+
+transform:translateY(-120vh);
+
+}
+
+}
+
+#celebrateBtn{
+
+margin-top:45px;
+
+padding:16px 45px;
+
+border:none;
+
+border-radius:50px;
+
+font-size:18px;
+
+font-weight:bold;
+
+background:gold;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+#celebrateBtn:hover{
+
+transform:scale(1.05);
+
+}
+
+
+
+/* ===========================
+   SCENE 7
+=========================== */
+
+#scene7{
+
+position:fixed;
+inset:0;
+
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+
+background:linear-gradient(180deg,#050510,#12002f,#000);
+
+overflow-y:auto;
+overflow-x:hidden;
+
+z-index:9000;
+
+text-align:center;
+
+padding:40px 20px;
+
+}
+
+.final-title{
+
+font-size:clamp(2.2rem,7vw,4.4rem);
+
+color:white;
+
+text-shadow:
+
+0 0 20px gold,
+0 0 50px gold;
+
+animation:pulse 2s infinite;
+
+}
+
+.mentor-name{
+
+margin-top:20px;
+
+font-size:clamp(1.4rem,4vw,2.5rem);
+
+color:#FFD700;
+
+}
+
+.final-message{
+
+margin-top:35px;
+
+font-size:clamp(1rem,2.2vw,1.5rem);
+
+line-height:1.8;
+
+max-width:850px;
+
+color:#eeeeee;
+
+}
+
+#restartBtn{
+
+margin-top:clamp(30px,6vw,60px);
+
+padding:16px 45px;
+
+border:none;
+
+border-radius:50px;
+
+background:gold;
+
+font-size:clamp(1rem,2vw,1.4rem);
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.4s;
+
+}
+
+#restartBtn:hover{
+
+transform:scale(1.08);
+
+}
+
+@media(max-width:480px){
+
+#scene7{
+
+padding:30px 16px;
+
+}
+
+.final-message{
+
+line-height:1.7;
+
+}
+
+}
+
+@keyframes pulse{
+
+50%{
+
+transform:scale(1.05);
+
+}
+
+}
